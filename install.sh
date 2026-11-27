@@ -111,7 +111,7 @@ link_tree() (
 )
 
 install_links() {
-    for tool in bash claude codex emacs ghostty herdr home-manager hunk nix nvim omp opencode pi scripts wezterm zeno zshctl; do
+    for tool in bash claude codex emacs ghostty herdr home-manager hunk nix nvim omp opencode pi rex scripts wezterm zeno zshctl; do
         [ -d "$repo/$tool" ] || continue
         case "$tool" in
             claude|codex|omp|pi) destination=$home/.$tool ;;
